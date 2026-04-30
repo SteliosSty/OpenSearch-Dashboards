@@ -1,0 +1,1 @@
+export const MOODLE_TRAINING_ANALYTICS_EMBEDDABLE = 'moodleTrainingAnalyticsEmbeddable';

@@ -1,0 +1,7 @@
+{
+  "prefix": "moodleAnalytics",
+  "paths": {
+    "moodleAnalytics": "."
+  },
+  "translations": ["translations/ja-JP.json"]
+}
